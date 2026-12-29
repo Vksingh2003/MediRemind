@@ -1,0 +1,77 @@
+{
+  "हिन्दी": {
+    "translation": {
+      "dashboard": "डैशबोर्ड",
+      "medicines": "मेरी दवाएँ",
+      "add": "दवा जोड़ें",
+      "schedule": "समय सारणी",
+      "prescriptions": "पर्चा स्कैन करें",
+      "history": "इतिहास",
+      "inventory": "स्टॉक",
+      "caregivers": "देखभालकर्ता",
+      "reports": "रिपोर्ट",
+      "notifications": "सूचनाएँ",
+      "profile": "प्रोफ़ाइल",
+      "settings": "सेटिंग्स",
+      "assistant": "सहायक",
+      "patients": "मरीज़",
+      "connect": "मरीज़ जोड़ें",
+      "monitoring": "निगरानी",
+      "alerts": "अलर्ट",
+      "refills": "रीफिल",
+      "taken": "ले ली",
+      "snooze": "बाद में",
+      "unable": "नहीं ले सके"
+    }
+  },
+  "தமிழ்": {
+    "translation": {
+      "dashboard": "முகப்பு",
+      "medicines": "மருந்துகள்",
+      "add": "மருந்து சேர்க்க",
+      "schedule": "அட்டவணை",
+      "prescriptions": "மருந்துச் சீட்டு",
+      "history": "வரலாறு",
+      "inventory": "இருப்பு",
+      "caregivers": "பராமரிப்பாளர்கள்",
+      "reports": "அறிக்கைகள்",
+      "notifications": "அறிவிப்புகள்",
+      "profile": "சுயவிவரம்",
+      "settings": "அமைப்புகள்",
+      "assistant": "உதவி",
+      "patients": "நோயாளிகள்",
+      "connect": "இணைக்க",
+      "monitoring": "கண்காணிப்பு",
+      "alerts": "எச்சரிக்கை",
+      "refills": "மறு நிரப்பு",
+      "taken": "எடுத்தேன்",
+      "snooze": "ஒத்திவை",
+      "unable": "எடுக்க இயலவில்லை"
+    }
+  },
+  "తెలుగు": {
+    "translation": {
+      "dashboard": "ముఖపుట",
+      "medicines": "మందులు",
+      "add": "మందు జోడించండి",
+      "schedule": "షెడ్యూల్",
+      "prescriptions": "ప్రిస్క్రిప్షన్",
+      "history": "చరిత్ర",
+      "inventory": "నిల్వ",
+      "caregivers": "సంరక్షకులు",
+      "reports": "నివేదికలు",
+      "notifications": "సూచనలు",
+      "profile": "ప్రొఫైల్",
+      "settings": "సెట్టింగులు",
+      "assistant": "సహాయకుడు",
+      "patients": "రోగులు",
+      "connect": "కనెక్ట్ చేయండి",
+      "monitoring": "పర్యవేక్షణ",
+      "alerts": "హెచ్చరికలు",
+      "refills": "రీఫిల్",
+      "taken": "తీసుకున్నాను",
+      "snooze": "వాయిదా",
+      "unable": "తీసుకోలేకపోయాను"
+    }
+  }
+}

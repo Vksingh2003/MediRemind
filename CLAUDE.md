@@ -1,0 +1,2 @@
+# Development
+Read README.md and ARCHITECTURE.md first. UI in src, Hono and Cron under backend/src, incremental D1 changes in migrations. Use fictional data in tests and keep demo state in memory. Enforce ownership and permissions in the Worker. Never log secrets or medical records. Keep API responses out of service worker caches. No paid dependencies or billing changes. Preserve historical doses. Run check, lint, tests, build and Wrangler dry run before release. Maintain PROJECT_STATUS.md and TODO.md.
