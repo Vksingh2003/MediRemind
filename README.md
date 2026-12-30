@@ -1,4 +1,8 @@
 # MediRemind
+
+Live preview 
+
+mediremind.vks84425.workers.dev
 Never miss a dose. Always stay connected.
 
 This is a Cloudflare demonstration for **fictional data only**. Keep a separate reminder. An unconfirmed dose means there is no recorded confirmation. A phone, network or service failure can prevent any reminder. This software is unsuitable for emergency monitoring, diagnosis or treatment decisions.
